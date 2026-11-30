@@ -1,0 +1,10 @@
+# Local workspace state
+.metadata/
+.vs/
+*.user
+
+# Compiled Java classes and native intermediates
+*.class
+*.obj
+*.pdb
+*.ilk
